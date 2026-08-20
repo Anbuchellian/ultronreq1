@@ -1,9 +1,11 @@
-# ULTRONREQ — Better Working MVP
+# ULTRONREQ
 
-An end-to-end, hackathon-ready recruitment intelligence MVP inspired by the supplied ULTRONREQ UI.
+Multi-company recruitment intelligence SaaS for creating hiring campaigns, collecting applications, and making evidence-backed decisions.
 
 ## Included
 - Recruiter authentication and company workspace
+- Company signup with admin, recruiter, HR, and hiring manager roles
+- Team invitations within an organization workspace
 - Job creation with required/preferred skills and deadline
 - Unique public application link
 - Candidate self-application
@@ -37,6 +39,17 @@ Open http://127.0.0.1:5000
 Demo login:
 - Email: `demo@ultronreq.ai`
 - Password: `demo123`
+
+New teams can select **Create account** on the sign-in screen to create a company workspace. Candidate application links are public and do not require a candidate account.
+
+## Upload to GitHub
+Create an empty GitHub repository, then run these commands from this folder:
+```bash
+git remote add origin https://github.com/<your-username>/<repository-name>.git
+git push -u origin main
+```
+
+The repository excludes the local SQLite database, uploaded resumes, virtual environment, and environment files through `.gitignore`.
 
 ## Test the public application flow
 1. Sign in.

@@ -7,5 +7,5 @@ services:
       - ./uploads:/app/uploads
       - ./app.db:/app/app.db
     environment:
-      - SECRET_KEY=change-me-in-production
-      - DEMO_MODE=true
+      SECRET_KEY: ${SECRET_KEY:-ultronreq-dev-key}
+      DEMO_MODE: ${DEMO_MODE:-true}
